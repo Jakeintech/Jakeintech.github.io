@@ -1,20 +1,63 @@
 # iPhone apps and games by Jake Williams
 
-- [Reps: Gym Workout Tracker](https://jakeintech.github.io/reps-site/): Reps is a free gym workout tracker for iPhone and Apple Watch: log sets, weight and reps in one tap, with no account and no ads.
-- [Snowline: Ski Resort Builder](https://jakeintech.github.io/snowline-site/): Snowline is a ski resort builder for iPhone and iPad: draw trails and lifts with one finger, then watch hundreds of tiny skiers use them.
-- [Sandcastle: Seventh Wave](https://jakeintech.github.io/seventh-wave-site/): Sandcastle: Seventh Wave is a free sandcastle game for iPhone and iPad: dig, pack and keep your towers standing while the tide comes in.
-- [Chairline: Ski Resort Tycoon](https://jakeintech.github.io/chairline-site/): Chairline is a ski resort tycoon game for iPhone: build lifts, runs and a base village, set your prices, and see what each guest thinks of it.
-- [Flood Window: Backyard Rink](https://jakeintech.github.io/flood-window-site/): Flood Window tells you if tonight is a night to flood your backyard ice rink, from your own flood log and tonight's forecast.
-- [Quoted: Literary Quotes](https://jakeintech.github.io/quotedai-site/): Quoted is a daily quote app and widget for iPhone, iPad and Apple Watch that tells you which book, letter or speech each checked line came from.
-- [Tideway: Harbor Traffic](https://jakeintech.github.io/tideway-site/): Tideway is a harbor traffic game for iPhone and iPad: draw a lane from a gate to a berth and the ship follows it. Every lane you draw stays.
-- [Armbook: Pitch Count Tracker](https://jakeintech.github.io/armbook-site/): Armbook is a pitch count tracker for youth baseball and softball coaches and parents, on iPhone and Apple Watch.
-- [Horse Show Ledger](https://jakeintech.github.io/horse-show-ledger-site/): Horse Show Ledger is a horse show expense tracker for iPhone: every bill line, ribbon and shared cost in one private record.
-- [Predawn: Sun & Moon Planner](https://jakeintech.github.io/predawn-site/): Predawn is a sun and moon planner for photographers: pick a landmark and it finds the dates the sun or moon lines up behind it.
-- [Udāna: Yoga & Pilates Tracker](https://jakeintech.github.io/udana-site/): Udāna is a class journal for yoga, Pilates and barre on iPhone, iPad and Apple Watch: it keeps every class you take, with the songs that played.
-- [Sunblush: Sunset Forecast](https://jakeintech.github.io/sunblush-site/): Sunblush is a sunset forecast app for iPhone, iPad and Apple Watch: it tells you if tonight's sky is likely to be worth watching.
-- [Walkies: Dog Walker Arcade](https://jakeintech.github.io/walkies-site/): Walkies is a one-finger dog walking game for iPhone: clip on up to six dogs and get them home before the leashes tangle.
-- [Sway: Bird Puzzle](https://jakeintech.github.io/sway-site/): Sway is a bird puzzle for iPhone: perch each bird on a hanging branch and get them all to bed before it tips.
-- [Lichen: Chemistry Puzzle](https://jakeintech.github.io/lichen-site/): Lichen is a chemistry puzzle for iPhone and iPad: draw the bonds between atoms, and the finished board is a real molecule.
-- [Siren Grid: Dispatch City](https://jakeintech.github.io/siren-grid-site/): Siren Grid is a dispatch city builder for iPhone and iPad: lay the roads, place the stations and trace each ambulance, engine and patrol car to its call.
-- [Desire Lines: Roguelike](https://jakeintech.github.io/desire-lines-site/): Desire Lines is a free roguelike strategy game for iPhone and iPad: pave where the students will walk, then ring the bell and see if you were right.
-- [Night Signal: Forest Survival](https://jakeintech.github.io/nightsignal-site/): Night Signal is a forest survival game for iPhone: gather by day, keep the campfire burning at night, and repair the radio beacon.
+> 18 independent apps and games on the App Store and 7 more coming. None of them show ads. Each link goes to the app's own site.
+
+## Fitness and classes
+
+- [Reps: Gym Workout Tracker](https://jakeintech.github.io/reps-site/): Reps is a free gym workout tracker for iPhone and Apple Watch: log sets, weight and reps in one tap, with no account and no ads. Free to download.
+- [Udāna: Yoga & Pilates Tracker](https://jakeintech.github.io/udana-site/): Udāna is a class journal for yoga, Pilates and barre on iPhone, iPad and Apple Watch: it keeps every class you take, with the songs that played. Free to download.
+
+## Sky and weather
+
+- [Sunblush: Sunset Forecast](https://jakeintech.github.io/sunblush-site/): Sunblush is a sunset forecast app for iPhone, iPad and Apple Watch: it tells you if tonight's sky is likely to be worth watching. Free to download.
+- [Predawn: Sun & Moon Planner](https://jakeintech.github.io/predawn-site/): Predawn is a sun and moon planner for photographers on iPhone and iPad: pick a landmark and it finds the dates the sun or moon lines up behind it. Free to download.
+- [Flood Window: Backyard Rink](https://jakeintech.github.io/flood-window-site/): Flood Window is an iPhone app that tells you if tonight is a night to flood your backyard ice rink, from your own flood log and tonight's forecast. Paid download.
+
+## Sports records
+
+- [Armbook: Pitch Count Tracker](https://jakeintech.github.io/armbook-site/): Armbook is a pitch count tracker for youth baseball and softball coaches and parents, on iPhone and Apple Watch. Free to download.
+- [Horse Show Ledger](https://jakeintech.github.io/horse-show-ledger-site/): Horse Show Ledger is a horse show expense tracker for iPhone: every bill line, ribbon and shared cost in one private record. Free to download.
+
+## Reading
+
+- [Quoted: Literary Quotes](https://jakeintech.github.io/quotedai-site/): Quoted is a daily quote app and widget for iPhone, iPad and Apple Watch that tells you which book, letter or speech each checked line came from. Free to download.
+
+## Building and strategy games
+
+- [Chairline: Ski Resort Tycoon](https://jakeintech.github.io/chairline-site/): Chairline is a ski resort tycoon game for iPhone: build lifts, runs and a base village, set your prices, and see what each guest thinks of it. Paid download.
+- [Snowline: Ski Resort Builder](https://jakeintech.github.io/snowline-site/): Snowline is a ski resort builder for iPhone and iPad: draw trails and lifts with one finger, then watch hundreds of tiny skiers use them. Paid download.
+- [Siren Grid: Dispatch City](https://jakeintech.github.io/siren-grid-site/): Siren Grid is a dispatch city builder for iPhone and iPad: lay the roads, place the stations and trace each ambulance, engine and patrol car to its call. Paid download.
+- [Tideway: Harbor Traffic](https://jakeintech.github.io/tideway-site/): Tideway is a harbor traffic game for iPhone and iPad: draw a lane from a gate to a berth and the ship follows it. Every lane you draw stays. Free to download.
+- [Desire Lines: Roguelike](https://jakeintech.github.io/desire-lines-site/): Desire Lines is a free roguelike strategy game for iPhone and iPad: pave where the students will walk, then ring the bell and see if you were right. Free to download.
+
+## Puzzle games
+
+- [Lichen: Chemistry Puzzle](https://jakeintech.github.io/lichen-site/): Lichen is a chemistry puzzle for iPhone and iPad: draw the bonds between atoms, and the finished board is a real molecule. Free to download.
+- [Sway: Bird Puzzle](https://jakeintech.github.io/sway-site/): Sway is a bird puzzle for iPhone: perch each bird on a hanging branch and get them all to bed before it tips. Free to download.
+
+## Action and survival games
+
+- [Sandcastle: Seventh Wave](https://jakeintech.github.io/seventh-wave-site/): Sandcastle: Seventh Wave is a free sandcastle game for iPhone and iPad: dig, pack and keep your towers standing while the tide comes in. Free to download.
+- [Walkies: Dog Walker Arcade](https://jakeintech.github.io/walkies-site/): Walkies is a one-finger dog walking game for iPhone: clip on up to six dogs and get them home before the leashes tangle. Free to download.
+- [Night Signal: Forest Survival](https://jakeintech.github.io/nightsignal-site/): Night Signal is a forest survival game for iPhone, solo or co-op for up to 4 players: gather by day, keep the campfire burning at night, and repair the radio beacon. Free to download.
+
+## Coming to the App Store (not released yet)
+
+- [Cookie Booth Counter](https://jakeintech.github.io/cookie-booth-counter-site/): Cookie Booth Counter is an iPhone app for adult troop volunteers: tally cookie booth sales, then check the boxes, the cash box and the shift split. Not released yet.
+- [Left on the Floor](https://jakeintech.github.io/left-on-the-floor-site/): Left on the Floor is a speaking coach for iPhone that plays your own take back to you with the ums it hears cut out. Not released yet.
+- [Flowline: Lava Island Puzzle](https://jakeintech.github.io/flowline-site/): Flowline is a lava puzzle and strategy game for iPhone: steer the lava away from your villages and settle the new land it makes. Not released yet.
+- [Cutwax](https://jakeintech.github.io/cutwax-site/): Cutwax is a one-thumb arcade game for iPhone and iPad: cut one line into a spinning record and never touch it. There is a version to play in the browser now. Not released yet.
+- [Cowabubble](https://jakeintech.github.io/cowabubble-site/): Cowabubble is a one-thumb bubble gum game for iPhone and iPad: hold to blow, let go before it pops, and float a cow over the Moon. Not released yet.
+- [Gulpcase](https://jakeintech.github.io/gulpcase-site/): Gulpcase is a one-thumb arcade game for iPhone and iPad: flick things into a hungry suitcase and zip him up before he pops. Not released yet.
+- [Hideyhole](https://jakeintech.github.io/hideyhole-site/): Hideyhole is a blanket fort building game for children on iPhone and iPad: drape blankets over furniture, clip them up and switch off the lights. Not released yet.
+
+## Guides and calculators
+
+- [How do I track horse show expenses?](https://jakeintech.github.io/horse-show-ledger-site/horse-show-expense-tracker.html)
+- [How can I practice drawing covalent bonds?](https://jakeintech.github.io/lichen-site/practice-drawing-covalent-bonds.html)
+- [Is there a game about desire paths?](https://jakeintech.github.io/desire-lines-site/desire-path-game.html)
+- [Is there a sandcastle game with no ads?](https://jakeintech.github.io/seventh-wave-site/sandcastle-game.html)
+- [Is there a gym workout tracker with no account?](https://jakeintech.github.io/reps-site/workout-tracker-no-account.html)
+- [Barbell plate calculator](https://jakeintech.github.io/reps-site/plate-calculator.html)
+- [One-rep max calculator](https://jakeintech.github.io/reps-site/one-rep-max-calculator.html)
+- [Is there a quote app that shows where each quote came from?](https://jakeintech.github.io/quotedai-site/quotes-with-sources.html)
