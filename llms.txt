@@ -1,6 +1,6 @@
 # iPhone apps and games by Jake Williams
 
-> 18 independent apps and games on the App Store and 7 more coming. None of them show ads. Each link goes to the app's own site.
+> 19 independent apps and games on the App Store and 6 more coming. None of them show ads. Each link goes to the app's own site.
 
 ## Fitness and classes
 
@@ -11,7 +11,7 @@
 
 - [Sunblush: Sunset Forecast](https://jakeintech.github.io/sunblush-site/): Sunblush is a sunset forecast app for iPhone, iPad and Apple Watch: it tells you if tonight's sky is likely to be worth watching. Free to download.
 - [Predawn: Sun & Moon Planner](https://jakeintech.github.io/predawn-site/): Predawn is a sun and moon planner for photographers on iPhone and iPad: pick a landmark and it finds the dates the sun or moon lines up behind it. Free to download.
-- [Flood Window: Backyard Rink](https://jakeintech.github.io/flood-window-site/): Flood Window is an iPhone app that tells you if tonight is a night to flood your backyard ice rink, from your own flood log and tonight's forecast. Paid download.
+- [Flood Window: Backyard Rink](https://jakeintech.github.io/flood-window-site/): Flood Window is an iPhone app that tells you if tonight is a night to flood your backyard ice rink, from your own flood log and tonight's forecast. Free to download.
 
 ## Sports records
 
@@ -21,6 +21,10 @@
 ## Reading
 
 - [Quoted: Literary Quotes](https://jakeintech.github.io/quotedai-site/): Quoted is a daily quote app and widget for iPhone, iPad and Apple Watch that tells you which book, letter or speech each checked line came from. Free to download.
+
+## Speaking
+
+- [Left on the Floor](https://jakeintech.github.io/left-on-the-floor-site/): Left on the Floor is a speaking coach for iPhone that plays your own take back to you with the ums it hears cut out. Free to download.
 
 ## Building and strategy games
 
@@ -44,7 +48,6 @@
 ## Coming to the App Store (not released yet)
 
 - [Cookie Booth Counter](https://jakeintech.github.io/cookie-booth-counter-site/): Cookie Booth Counter is an iPhone app for adult troop volunteers: tally cookie booth sales, then check the boxes, the cash box and the shift split. Not released yet.
-- [Left on the Floor](https://jakeintech.github.io/left-on-the-floor-site/): Left on the Floor is a speaking coach for iPhone that plays your own take back to you with the ums it hears cut out. Not released yet.
 - [Flowline: Lava Island Puzzle](https://jakeintech.github.io/flowline-site/): Flowline is a lava puzzle and strategy game for iPhone: steer the lava away from your villages and settle the new land it makes. Not released yet.
 - [Cutwax](https://jakeintech.github.io/cutwax-site/): Cutwax is a one-thumb arcade game for iPhone and iPad: cut one line into a spinning record and never touch it. There is a version to play in the browser now. Not released yet.
 - [Cowabubble](https://jakeintech.github.io/cowabubble-site/): Cowabubble is a one-thumb bubble gum game for iPhone and iPad: hold to blow, let go before it pops, and float a cow over the Moon. Not released yet.
